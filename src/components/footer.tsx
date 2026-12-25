@@ -30,7 +30,7 @@ export function Footer() {
           <h2 className="mb-2 font-sans text-lg">Get in touch</h2>
           <ul>
             <li><a className={`${item} wrap-anywhere`} href={`mailto:${site.email}`}>{site.email}</a></li>
-            <li><a className={item} href={whatsappLink()} target="_blank" rel="noopener">WhatsApp {site.whatsappDisplay}</a></li>
+            <li><a className={item} href={whatsappLink()} target="_blank" rel="noopener">WhatsApp {site.whatsappDisplay}</a></li><li><a className={item} href="https://share.google/TosSpkKieON3M30t0" target="_blank" rel="noopener">Find us on Google</a></li>
           </ul>
         </div>
       </div>
