@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} | Web and digital studio in Islamabad`, template: `%s | ${site.name}` },
   description: site.description,
   applicationName: site.name,
-  formatDetection: { telephone: false },
+  formatDetection: { telephone: false },  verification: { google: "_eaJnWmnq26EdRiNPa4qlQzuRK5185fEzgeVzf24G4A" },
 };
 export const viewport: Viewport = { themeColor: "#001848" };
 
