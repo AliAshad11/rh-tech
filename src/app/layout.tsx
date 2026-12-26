@@ -33,6 +33,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             "@type": "ProfessionalService",
             "@id": `${site.url}/#business`,
             name: site.name,
+            foundingDate: "2024-08",
+            founder: { "@type": "Person", name: "Ali Ashad" },
             url: site.url,
             description: site.description,
             email: site.email,
