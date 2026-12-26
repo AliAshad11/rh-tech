@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             image: `${site.url}/og.jpg`,
             logo: `${site.url}/logo.png`,
             address: { "@type": "PostalAddress", streetAddress: site.area, addressLocality: site.city, addressCountry: "PK" },
-            areaServed: ["Islamabad, Pakistan", ...countries], sameAs: ["https://www.instagram.com/rhtech_12/", "https://share.google/TosSpkKieON3M30t0"], openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
+            areaServed: ["Islamabad, Pakistan", ...countries], sameAs: ["https://www.instagram.com/rhtech_12/", "https://share.google/TosSpkKieON3M30t0", "https://www.facebook.com/profile.php?id=61576859412526"], openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
             knowsAbout: services.map((s) => s.name),
           }}
         />
