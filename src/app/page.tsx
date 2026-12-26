@@ -15,8 +15,8 @@ import { getService, serviceGroups, services } from "@/lib/services";
 import { site, whatsappLink } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "RH Tech | Websites, online shops and digital services, Islamabad",
-  description: site.description,
+  title: "RH Tech | Software Company in Islamabad",
+  description: "RH Tech is a software company in Islamabad providing website development, online stores, mobile apps, UI/UX design, SEO, AI automation and digital services.",
   path: "/",
 });
 
