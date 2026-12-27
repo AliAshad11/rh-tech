@@ -5,7 +5,7 @@ import { ServiceCard } from "@/components/service-card";
 import { pageMeta } from "@/lib/metadata";
 import { getService } from "@/lib/services";
 
-export const metadata = pageMeta({ title: "Services: websites, shops, design, SEO and automation", description: "Ten services from one team: custom websites, WordPress, Shopify, e-commerce, UI/UX, graphic design, video, SEO, social media and AI automation.", path: "/services" });
+export const metadata = pageMeta({ title: "Services | Website Development Agency in Islamabad", description: "Ten services from one team: custom websites, WordPress, Shopify, e-commerce, UI/UX, graphic design, video, SEO, social media and AI automation.", path: "/services" });
 
 const groups = [
   { id: "websites", title: "Get online", text: "You need a site, or the one you have is holding you back.", slugs: ["custom-website-development", "wordpress-squarespace-wix-development"], cols: "lg:grid-cols-[1.35fr_1fr]" },
