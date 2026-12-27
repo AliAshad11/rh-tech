@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/metadata";
 import { capitalise, countries, inWords, projects } from "@/lib/projects";
 import { services } from "@/lib/services";
 
-export const metadata = pageMeta({ title: "About us, a web and digital studio in Islamabad", description: "RH Tech is based in Gulberg, Islamabad. We build websites and online shops and look after the design, video, SEO and social media around them.", path: "/about" });
+export const metadata = pageMeta({ title: "About RH Tech, Software Company in Islamabad", description: "RH Tech is based in Gulberg, Islamabad. We build websites and online shops and look after the design, video, SEO and social media around them.", path: "/about" });
 
 const habits = [
   { title: "We ask what it is for", text: "Before colours and fonts we want to know what a visitor should do on the page. Book, buy, call or read. The design follows from that.", tone: "bg-navy text-white lg:col-span-7" },
