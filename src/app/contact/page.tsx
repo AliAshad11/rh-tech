@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/metadata";
 import { services } from "@/lib/services";
 import { site, whatsappLink } from "@/lib/site";
 
-export const metadata = pageMeta({ title: "Contact us for a quote", description: `Ask RH Tech for a quote by form, WhatsApp or email. We are in ${site.area}, ${site.city}, ${site.country}.`, path: "/contact" });
+export const metadata = pageMeta({ title: "Contact RH Tech Islamabad for a Website Quote", description: `Ask RH Tech for a quote by form, WhatsApp or email. We are in ${site.area}, ${site.city}, ${site.country}.`, path: "/contact" });
 
 export default function Contact() {
   const q = encodeURIComponent(site.mapQuery);
