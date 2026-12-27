@@ -23,7 +23,7 @@ export function Footer() {
         <nav aria-label="Company" className="lg:col-span-2">
           <h2 className="mb-2 font-sans text-lg">Company</h2>
           <ul>
-            {[["/portfolio", "Portfolio"], ["/about", "About"], ["/services", "All services"], ["/contact", "Contact"]].map(([href, label]) => <li key={href}><Link className={item} href={href}>{label}</Link></li>)}
+            {[["/portfolio", "Portfolio"], ["/about", "About"], ["/services", "All services"], ["/contact", "Contact"], ["https://techbehemoths.com/company/rh-tech", "RH Tech on TechBehemoths"]].map(([href, label]) => <li key={href}><Link className={item} href={href}>{label}</Link></li>)}
           </ul>
         </nav>
         <div className="lg:col-span-3">
