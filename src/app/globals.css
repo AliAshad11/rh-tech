@@ -137,3 +137,17 @@
   *, ::before, ::after { animation: none !important; transition: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+
+
+/* Final polish: calmer motion, readable hero, consistent controls. */
+h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}
+p,li{text-wrap:pretty}
+main img{object-fit:cover}
+.home-hero::after{background:linear-gradient(90deg,rgb(0 24 72/.98) 0%,rgb(0 24 72/.92) 42%,rgb(0 24 72/.48) 76%,rgb(0 24 72/.42) 100%),linear-gradient(0deg,rgb(0 24 72/.55),transparent 55%)}
+.home-hero h1,.home-hero p{text-shadow:0 2px 18px rgb(0 0 0/.45)}
+.home-hero::before,.hero-art,.service-art,.about-art-label{animation:none}
+.marquee-track{animation-duration:58s}
+main a.group{height:100%}
+:focus-visible{outline:3px solid #5cc8f5;outline-offset:3px}
+@media(max-width:1023px){.home-hero::after{background:linear-gradient(90deg,rgb(0 24 72/.97),rgb(0 24 72/.86) 72%,rgb(0 24 72/.55)),linear-gradient(0deg,rgb(0 24 72/.65),transparent 60%)}}
+@media(max-width:640px){.home-hero h1{font-size:clamp(2.3rem,11vw,3.15rem)!important;line-height:1.06!important}.about-art-label{display:none}input,select,textarea{font-size:16px!important;min-height:3rem}}
