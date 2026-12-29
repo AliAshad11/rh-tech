@@ -16,7 +16,7 @@ import { site, whatsappLink } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "RH Tech | Software Company in Islamabad",
-  description: "RH Tech is a software company in Islamabad providing website development, online stores, mobile apps, UI/UX design, SEO, AI automation and digital services.",
+  description: "RH Tech, based in Gulberg Greens, Islamabad, offers custom website development, WordPress, Squarespace and Wix development, Shopify stores, e-commerce solutions, mobile app development for Android and iOS, UI/UX design, graphic design, video editing, SEO, social media management, AI chatbot development, generative AI, AI automation and business process automation.",
   path: "/",
 });
 
