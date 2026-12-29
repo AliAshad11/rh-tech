@@ -88,7 +88,7 @@ export function Header({ services }: { services: NavService[] }) {
                   </li>
                 ))}
               </ul>
-              <Link href="/services" onClick={() => setDrop(false)} className="btn btn-navy mt-3 w-full">See all services</Link>
+              <Link href="/services" onClick={() => setDrop(false)} className="btn btn-navy mt-2 w-full">See all services</Link>
             </div>
           </div>
           {links.map((l) => (
@@ -109,7 +109,7 @@ export function Header({ services }: { services: NavService[] }) {
               <li key={l.href}><Link href={l.href} onClick={() => setMenu(false)} aria-current={active(l.href) ? "page" : undefined} className="block py-2.5">{l.label}</Link></li>
             ))}
           </ul>
-          <ul className="grid border-t border-white/25 pt-5 sm:grid-cols-2">
+          <ul className="grid grid-cols-1 border-t border-white/25 pt-5">
             {services.map((s) => (
               <li key={s.slug}><Link href={`/services/${s.slug}`} onClick={() => setMenu(false)} className="block py-2.5 text-frost">{s.name}</Link></li>
             ))}
