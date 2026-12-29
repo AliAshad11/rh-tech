@@ -77,11 +77,11 @@ export function Header({ services }: { services: NavService[] }) {
             <button ref={dropButton} type="button" aria-haspopup="menu" aria-expanded={drop} aria-controls="services-menu" onFocus={() => setDrop(true)} onClick={() => setDrop((v) => !v)} className={`flex cursor-pointer items-center gap-1.5 ${linkClass("/services")}`}>
               Services <ChevronIcon className={`size-4 transition-transform duration-200 ${drop ? "rotate-180" : ""}`} />
             </button>
-            <div id="services-menu" data-open={drop} className="drop-panel absolute top-full right-0 mt-3 w-[min(46rem,calc(100vw-2rem))] max-w-[calc(100vw-2rem)] rounded-card bg-white p-4 shadow-[0_24px_60px_-12px_rgb(0_24_72/.32)] ring-1 ring-line/70 xl:right-auto xl:-left-72">
-              <ul className="grid grid-cols-2 gap-1" role="menu">
+            <div id="services-menu" data-open={drop} className="drop-panel absolute top-full right-0 mt-3 max-h-[calc(100dvh-7rem)] w-[min(42rem,calc(100vw-2rem))] max-w-[calc(100vw-2rem)] overflow-y-auto overscroll-contain rounded-card bg-white p-3 shadow-[0_24px_60px_-12px_rgb(0_24_72/.32)] ring-1 ring-line/70 xl:right-auto xl:-left-72">
+              <ul className="grid grid-cols-1 gap-0.5 min-[900px]:grid-cols-2" role="menu">
                 {services.map((s) => (
                   <li key={s.slug}>
-                    <Link href={`/services/${s.slug}`} onClick={() => setDrop(false)} className="block rounded-btn px-4 py-3 leading-snug hover:bg-ice">
+                    <Link href={`/services/${s.slug}`} onClick={() => setDrop(false)} className="block rounded-btn px-3.5 py-2 leading-snug hover:bg-ice">
                       <span className="block font-semibold">{s.name}</span>
                       <span className="mt-0.5 block text-base text-slate">{s.short}</span>
                     </Link>
