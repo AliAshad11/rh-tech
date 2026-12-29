@@ -24,7 +24,7 @@ const grid: [string, string][] = [
   ["custom-website-development", "lg:col-span-7"], ["shopify-stores", "lg:col-span-5"],
   ["wordpress-squarespace-wix-development", "lg:col-span-4"], ["ecommerce-solutions", "lg:col-span-4"], ["ui-ux-design", "lg:col-span-4"],
   ["graphic-design", "lg:col-span-5"], ["seo", "lg:col-span-7"],
-  ["video-editing", "lg:col-span-4"], ["social-media-management", "lg:col-span-4"], ["ai-automation", "lg:col-span-4"], ["mobile-app-development", "lg:col-span-4"], ["ai-chatbot-development", "lg:col-span-4"], ["business-process-automation", "lg:col-span-4"],
+  ["video-editing", "lg:col-span-4"], ["social-media-management", "lg:col-span-4"], ["ai-automation", "lg:col-span-4"], ["mobile-app-development", "lg:col-span-4"], ["ai-chatbot-development", "lg:col-span-4"], ["business-process-automation", "sm:col-span-2 lg:col-span-4"],
 ];
 
 const steps = [
