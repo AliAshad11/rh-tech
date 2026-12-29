@@ -5,13 +5,13 @@ import { ServiceCard } from "@/components/service-card";
 import { pageMeta } from "@/lib/metadata";
 import { getService } from "@/lib/services";
 
-export const metadata = pageMeta({ title: "Services | Website Development Agency in Islamabad", description: "Ten services from one team: custom websites, WordPress, Shopify, e-commerce, UI/UX, graphic design, video, SEO, social media and AI automation.", path: "/services" });
+export const metadata = pageMeta({ title: "Services | Website Development Agency in Islamabad", description: "Thirteen services from one team: custom websites, WordPress, mobile apps, Shopify, e-commerce, UI/UX, graphic design, video, SEO, social media, AI automation, AI chatbots and business process automation. By RH Tech in Islamabad.", path: "/services" });
 
 const groups = [
-  { id: "websites", title: "Get online", text: "You need a site, or the one you have is holding you back.", slugs: ["custom-website-development", "wordpress-squarespace-wix-development"], cols: "lg:grid-cols-[1.35fr_1fr]" },
+  { id: "websites", title: "Get online", text: "You need a site, or the one you have is holding you back.", slugs: ["custom-website-development", "wordpress-squarespace-wix-development", "mobile-app-development"], cols: "lg:grid-cols-[1.35fr_1fr]" },
   { id: "selling", title: "Sell online", text: "You want orders to come in without a phone call for each one.", slugs: ["shopify-stores", "ecommerce-solutions"], cols: "lg:grid-cols-[1.15fr_1fr]" },
   { id: "design", title: "Look right", text: "You want people to recognise you and find their way around.", slugs: ["ui-ux-design", "graphic-design", "video-editing"], cols: "lg:grid-cols-3" },
-  { id: "growth", title: "Get found and save time", text: "The site is live. Now it needs visitors and fewer manual jobs.", slugs: ["seo", "social-media-management", "ai-automation"], cols: "lg:grid-cols-[1.5fr_1fr_1fr]" },
+  { id: "growth", title: "Get found and save time", text: "The site is live. Now it needs visitors and fewer manual jobs.", slugs: ["seo", "social-media-management", "ai-automation", "ai-chatbot-development", "business-process-automation"], cols: "lg:grid-cols-[1.5fr_1fr_1fr]" },
 ];
 
 export default function Services() {
