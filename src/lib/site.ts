@@ -15,12 +15,12 @@ export const site = {
   email: "rhtech374@gmail.com",
   whatsappDigits,
   whatsappDisplay: "+92 315 8278337",
-  area: "Gulberg",
+  area: "Gulberg Greens",
   city: "Islamabad",
   country: "Pakistan",
-  mapQuery: "Gulberg, Islamabad, Pakistan",
+  mapQuery: "Gulberg Greens, Islamabad, Pakistan",
   description:
-    "RH Tech is a web and digital studio in Gulberg, Islamabad. We build websites and online shops, and handle design, video, SEO, social media and automation.",
+    "RH Tech, based in Gulberg Greens, Islamabad, offers custom website development, WordPress, Squarespace and Wix development, Shopify stores, e-commerce solutions, mobile app development for Android and iOS, UI/UX design, graphic design, video editing, SEO, social media management, AI chatbot development, generative AI, AI automation and business process automation.",
 } as const;
 
 export const whatsappIsValid = /^923\d{9}$/.test(whatsappDigits);
