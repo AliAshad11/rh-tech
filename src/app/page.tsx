@@ -14,11 +14,12 @@ import { capitalise, featuredProjects, inWords, travelCount } from "@/lib/projec
 import { getService, serviceGroups, services } from "@/lib/services";
 import { site, whatsappLink } from "@/lib/site";
 
-export const metadata = pageMeta({
+export const metadata = {   ...pageMeta({
   title: "RH Tech | Software Company in Islamabad",
   description: "RH Tech, based in Gulberg Greens, Islamabad, offers custom website development, WordPress, Squarespace and Wix development, Shopify stores, e-commerce solutions, mobile app development for Android and iOS, UI/UX design, graphic design, video editing, SEO, social media management, AI chatbot development, generative AI, AI automation and business process automation.",
-  path: "/",
-});
+  path: "/", }), 
+  openGraph: { title: "RH Tech | Software Company in Islamabad", description: "Websites, Shopify stores, mobile apps, AI chatbots and automation by RH Tech, located in Gulberg Greens, Islamabad. WhatsApp +92 315 8278337", url: "/", siteName: "RH Tech", locale: "en_GB", type: "website", images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "RH Tech, software company in Islamabad" }] }, twitter: { card: "summary_large_image", title: "RH Tech | Software Company in Islamabad", description: "Websites, Shopify stores, mobile apps, AI chatbots and automation by RH Tech, located in Gulberg Greens, Islamabad. WhatsApp +92 315 8278337", images: ["/og.jpg"] },
+};
 
 const grid: [string, string][] = [
   ["custom-website-development", "lg:col-span-7"], ["shopify-stores", "lg:col-span-5"],
