@@ -53,7 +53,7 @@ export default function Home() {
         <div className="wrap pt-[clamp(4rem,8vw,7.4rem)] pb-[clamp(3rem,5vw,5rem)]">
           <p className="hero-kicker mb-5">Web design, development and digital growth</p>
           <h1 className="h-hero max-w-[45rem]">Make your website the easiest next step</h1>
-          <p className="lead mt-7 max-w-[30rem] text-frost">RH Tech is a software company located in Gulberg Greens, Islamabad. We build custom websites, Shopify and WordPress stores, Android and iOS mobile apps, AI chatbots, AI automation and business process automation that help people book, buy and get in touch.</p>
+          <p className="lead mt-7 max-w-[30rem] text-frost">RH Tech is a software company. We build custom websites, Shopify and WordPress stores, Android and iOS mobile apps, AI chatbots, AI automation and business process automation that help people book, buy and get in touch.</p>
           <div className="mt-9 flex flex-wrap gap-3.5"><Link href="/contact" className="btn btn-swoosh">Get a quote</Link><Link href="/portfolio" className="btn btn-outline">See our work</Link></div>
           <ul className="mt-[clamp(3.5rem,7vw,6.5rem)] grid gap-3 md:grid-cols-3">
             {serviceGroups.map((g) => (
